@@ -1,2 +1,7 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/blog"
+  to = "/xm-forex-rehberleri"
+  status = 301
