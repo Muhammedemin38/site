@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="QHZkmCFU3eIo5CuU9_t9kA6wNCcHrxD4PE1dLfcD2Q4" />
+<title>Ortak Rehberi</title>
+<meta name="claude:search" content="Bağımsız bir XM iş ortağının Türkçe tanıtım sitesi. Menü, kayıt butonunun altında ortaklık açıklaması, ürün kartları, hesap açmadan önce kontrol listesi, destek ve risk uyarısı bulunur. Koyu üst bölümlü, turkuaz vurgulu, mobil uyumlu bir açılış sayfası.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--navy:#0E111C;--blue:#0E7C7B;--link:#0B6E6D;--ink:#0E111C;--muted:#5B6475;--soft:#A7AFBF;--line:#D0D5DD;--wrap:1200px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:var(--link)}a:hover{color:#0A6362}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 30px;border:0;border-radius:6px;background:#2F6FED;color:#fff;font-weight:600;font-size:17px;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:#1F5BD6;color:#fff;transform:translateY(-1px)}
+:focus-visible{outline:3px solid #7ADBD5;outline-offset:2px}
+svg.i{width:16px;height:16px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<style>
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+.top{display:flex;justify-content:flex-end;align-items:center;gap:22px;font-size:15px;padding-top:6px}
+.top a{text-decoration:none;color:#fff}
+.sep{width:1px;height:20px;background:#3A4150}
+.plain{display:flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font-weight:500;padding:0;min-height:44px}
+.bar{display:flex;align-items:center;gap:48px;padding:6px 0 16px}
+.logo{font-weight:800;font-size:24px;letter-spacing:-.5px;color:#fff;text-decoration:none}
+.logo span{color:var(--blue)}
+nav.main{display:flex;align-items:center;gap:32px;font-size:17px;font-weight:600}
+nav.main>a,nav.main .dd>button{color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;min-height:44px;font-weight:600;font-size:17px}
+.new{background:#FDE8E8;color:#C81E1E;font-size:13px;padding:4px 11px;border-radius:999px;font-weight:600}
+.dd{position:relative}
+.dd .i{transition:transform .2s}
+.dd.open .i{transform:rotate(180deg)}
+nav.main .dd>button{position:relative}
+nav.main .dd.open>button{color:#4FC4BE}
+@media (min-width:1061px){nav.main .dd.open>button::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:3px;background:#0E7C7B;border-radius:2px}nav.main .menu{top:calc(100% + 16px)}}
+.menu{position:absolute;top:100%;left:-16px;min-width:230px;background:#fff;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.3);padding:8px;display:none;z-index:60}
+.dd.open .menu{display:block}
+.menu a{display:block;padding:11px 14px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px}
+.menu a:hover{background:#F1F4FA;color:var(--blue)}
+.lang .menu{left:auto;right:0;min-width:150px}
+.acts{margin-left:auto;display:flex;align-items:center;gap:28px}
+.acts a{color:#fff;text-decoration:none;font-size:17px;font-weight:600}
+.reg{background:#fff;color:var(--navy);border:1px solid var(--line);border-radius:8px;font-size:16px;font-weight:400;padding:11px 15px;line-height:1.4}
+.acts .reg{text-decoration:none;color:#344054;font-weight:400;font-size:17px}.reg:hover{background:#EEF2FA}
+.disc{font-size:13px;color:#000}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;margin-left:-10px;margin-right:auto;align-items:center;justify-content:center}
+.mextra,.burger .ix{display:none}
+@media (max-width:1060px){
+  .top{display:none}
+  .bar{padding:12px 0;gap:16px;flex-wrap:wrap}
+  .burger{display:flex}
+  nav.main,.acts{display:none;width:100%}
+  header.open .bar{position:fixed;inset:0;z-index:200;background:#fff;color:#0E111C;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:14px 20px 24px;overflow-y:auto}
+  header.open .burger{color:#0E111C;align-self:flex-start;margin:0 0 18px -10px}
+  header.open .burger .ib{display:none}header.open .burger .ix{display:block}
+  header.open nav.main{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  header.open nav.main>a,header.open nav.main .dd>button{width:100%;justify-content:space-between;color:#0E111C;font-size:19px;font-weight:500;min-height:64px;padding:0 12px;border:0;border-radius:10px}
+  header.open nav.main>a:hover,header.open nav.main .dd>button:hover{background:#F2F6FE;color:#0B6E6D}
+  header.open nav.main .dd.open>button{color:#0B6E6D;background:#F2F6FE}
+  header.open nav.main .dd.open>button::after{display:none}
+  header.open nav.main .i{width:20px;height:20px;color:#5B6475}
+  header.open .menu{position:static;box-shadow:none;background:none;margin:2px 0 8px;padding:0 0 0 12px}
+  header.open .menu a{color:#344054;font-size:17px;padding:12px}
+  header.open .menu a:hover{background:#F4F5F7;color:#0B6E6D}
+  header.open .mextra{display:block;border-top:1px solid #E4E7EC;margin-top:18px;padding-top:22px}
+  .mlang{display:flex;align-items:center;gap:18px;font-size:19px;font-weight:500;padding:8px 12px 28px;color:#0E111C}
+  .mstores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}
+  .mstores a{display:flex;flex-direction:column;justify-content:center;height:58px;padding:0 16px;border:1px solid #8A93A6;border-radius:10px;color:#1A1F2B;text-decoration:none;line-height:1.15}
+  .mstores small{font-size:11px;color:#5B6475}.mstores strong{font-size:18px;font-weight:600}
+  header.open .acts{display:flex;flex-direction:column;align-items:stretch;gap:14px;margin:auto 0 0}
+  header.open .acts .reg{order:1;background:#1A1F2B;color:#fff;border:0;min-height:58px;font-size:19px;display:flex;align-items:center;justify-content:center;border-radius:8px}
+  header.open .acts .reg:hover{background:#2A3142}
+  header.open .acts a:not(.reg){order:2;border:1px solid #D0D5DD;border-radius:8px;color:#1A1F2B;min-height:58px;font-size:19px;font-weight:400;display:flex;align-items:center;justify-content:center}
+}
+</style>
+<style>header .logo{font-size:21px;white-space:nowrap}header .note{font-size:13px;color:#C3C8D2}@media(max-width:1060px){header .logo{margin-right:auto}.burger{margin-right:0}header.open .logo{color:#0E111C;margin:0 0 14px 12px}}</style>
+<header id="hdr">
+  <div class="wrap">
+    <div class="top">
+      <a href="https://www.xmglobal.com/tr" rel="noopener">XM resmî sitesi</a><div class="sep"></div>
+      <a href="https://www.xmtrglobal.com/tr/help-center/home" rel="noopener">XM yardım merkezi</a>
+    </div>
+    <div class="bar">
+      <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><svg class="ib" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ix" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <a class="logo" href="#">Ortak Rehberi</a>
+      <nav class="main" aria-label="Ana menü">
+        <a href="https://partners.xmtrglobal.com/tr/landing/promo-global-dec-2026" rel="noopener">Promosyonlar <span class="new">YENİ</span></a>
+        <div class="dd">
+          <button aria-expanded="false" aria-haspopup="true">Maddi imkanlar <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="menu"><a href="https://partners.xmtrglobal.com/tr/paymentplans" rel="noopener">Ödeme planları</a><a href="https://partners.xmtrglobal.com/tr/affiliates-rewards-program" rel="noopener">Ödüller</a><a href="https://partners.xmtrglobal.com/tr/advantages" rel="noopener">Avantajlar</a></div>
+        </div>
+        <a href="https://partners.xmtrglobal.com/tr/partner-types" rel="noopener">Ortaklık çeşitleri</a>
+        <div class="dd">
+          <button aria-expanded="false" aria-haspopup="true">Diğer <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="menu"><a href="https://partners.xmtrglobal.com/tr/support" rel="noopener">İletişim</a><a href="https://partners.xmtrglobal.com/tr/social-copy-trading" rel="noopener">XM copy trade</a><a href="https://partners.xmtrglobal.com/tr/social-competitions" rel="noopener">XM yarışmaları</a></div>
+        </div>
+      </nav>
+      <div class="acts"><a href="https://my.xmtrglobal.com/tr/member" rel="noopener">XM'e giriş</a><a class="reg" href="https://affs.click/m3dnp" rel="noopener sponsored">XM'de hesap aç</a></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;text-align:center;padding:clamp(70px,10vw,120px) 0 clamp(60px,6vw,80px)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px}
+.eyebrow{font-size:16px;font-weight:700;color:#fff}
+.eyebrow span{font-weight:400;color:#A7AFBF}
+.offer{font-size:15px;color:#7FAEFF;margin-top:-6px}
+@media (max-width:900px){.dk{display:none}}
+@media (max-width:600px){.hero .btn{width:100%;font-size:19px;padding:12px 8px;font-weight:500;min-height:58px;border-radius:8px}.eyebrow{font-size:15px}.hero h1{font-size:35px;line-height:1.3}}
+.hero h1{font-size:clamp(34px,4.1vw,58px);line-height:1.35;font-weight:700;letter-spacing:-.5px;max-width:1160px;margin-top:-8px;background:linear-gradient(180deg,#FFFFFF 0%,#E4E7EC 45%,#9DA4B2 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:#C3C8D2;max-width:860px}
+.hero .btn{margin-top:18px;font-size:18px;font-weight:600;padding:12px 18px;min-height:52px}
+.draw{stroke-dasharray:2200;stroke-dashoffset:2200;animation:draw 2.6s ease-out .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.assets{position:relative;margin-top:clamp(56px,7vw,90px)}
+.hero .at{max-width:none;font-size:15px;font-weight:600;color:#fff;margin-bottom:22px}
+.track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 20px}.track::-webkit-scrollbar{display:none}
+.belt{display:flex;gap:24px;width:max-content;margin-inline:auto}.asset{scroll-snap-align:center}
+.asset{flex:none;width:206px;display:flex;align-items:center;gap:14px;padding:18px 16px;border-radius:10px;background:rgba(29,34,50,.94);border:1px solid rgba(255,255,255,.05);text-align:left;color:#fff;text-decoration:none;transition:background .2s}
+.asset:hover{background:rgba(55,63,90,.8);color:#fff}
+.asset svg{flex:none;width:30px;height:30px}
+.asset b{display:block;font-size:17px;font-weight:700;line-height:1.2}
+.asset span{display:block;font-size:13px;color:#C9CED8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.help{position:fixed;right:24px;bottom:84px;z-index:40;width:56px;height:56px;border-radius:50%;background:#0B6E6D;border:0;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(20,40,120,.45);color:#fff;text-decoration:none}
+.help:hover{background:#0A6362}
+</style>
+<section class="hero">
+  <svg viewBox="0 0 1440 720" preserveAspectRatio="none" aria-hidden="true" id="waves"><polyline class="draw" points="200,600 500,470 560,490 720,420 800,450 900,500 1100,410 1260,330 1440,240" fill="none" stroke="#2FA37A" stroke-opacity=".55" stroke-width="2"/><polyline class="draw" points="0,640 180,600 420,595 640,590 760,612 900,540 1020,520 1100,445 1200,360 1300,300 1440,250" fill="none" stroke="#35B5AE" stroke-width="2.5"/><g fill="#35B5AE"><circle cx="420" cy="595" r="5"/><circle cx="760" cy="612" r="5"/><circle cx="1020" cy="520" r="5"/><circle cx="1300" cy="300" r="5"/></g><g fill="#2FA37A"><circle cx="500" cy="470" r="5"/><circle cx="720" cy="420" r="5"/><circle cx="1260" cy="330" r="5"/></g></svg>
+  <div class="wrap">
+    <div class="eyebrow">20 milyondan fazla yatırımcı <span>XM'e güveniyor</span></div>
+    <h1>XM'in en çok ödül alan broker <br class="dk">olması tesadüf değil</h1>
+    <p>XM, yatırımcılara seçkin bir işlem ortamı sunuyor.</p>
+    <a class="btn" href="https://affs.click/m3dnp" rel="noopener sponsored">Yeni kayıt</a>
+    <small class="offer">Bağımsız XM iş ortağıyız, resmî XM sitesi değiliz. Kayıtlardan komisyon alabiliriz. Sermayeniz risk altındadır.</small>
+  </div>
+  <div class="assets">
+    <p class="at">XM'de işlem gören varlıklardan örnekler</p>
+    <div class="track" aria-label="Varlıklar"><div class="belt" id="belt"></div></div>
+  </div>
+</section>
+<a class="help" href="#destek" aria-label="Yardım"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 12a9 9 0 1 1-4-7.5L21 3v5"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7"/><circle cx="12" cy="16.5" r=".6"/></svg></a>
+
+<!-- ============ AWARD ============ -->
+<style>
+.award{background:var(--navy);color:#fff;padding:10px 0 80px;text-align:center}
+.award .wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
+.award h2{font-size:clamp(17px,1.5vw,19px);font-weight:400;order:3;margin-top:26px}
+.award h2 span{color:#8A93A6}
+.badges{order:2;width:100%;max-width:1160px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.badge{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.badge .bx{width:104px;height:56px;border:1px solid #3A4150;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;text-align:center;line-height:1.15;padding:5px}
+.badge small{font-size:13px;color:#A7AFBF;line-height:1.35;max-width:150px}
+.ribbon{order:1;margin-bottom:8px}
+@media (max-width:760px){.badges{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 14px}}
+@media (max-width:420px){.badges{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="award">
+  <div class="wrap">
+    <svg class="ribbon" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="6"/><circle cx="12" cy="9" r="3.4"/><path d="M8.5 13.8 7 21l3-1.6 2 2.1M15.5 13.8 17 21l-3-1.6-2 2.1"/></svg>
+    <div class="badges" id="badges"></div>
+    <h2>Hesap açmadan önce <span>bu altı başlığı XM'in belgelerinden kontrol edin</span></h2>
+  </div>
+</section>
+
+<!-- ============ FAVORILER ============ -->
+<style>
+.fav{background:#fff;padding:clamp(64px,8vw,104px) 0 clamp(50px,6vw,80px)}
+.fav .wrap{display:flex;flex-direction:column;align-items:center;gap:clamp(40px,5vw,60px)}
+.fav .head{text-align:center;display:flex;flex-direction:column;gap:16px;max-width:900px}
+.fav h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;letter-spacing:-1px;line-height:1.1;color:#0E111C}
+.fav h2 span{color:var(--blue)}
+.fav .head p{font-size:18px;color:var(--muted)}
+.fgrid{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;text-align:left}
+.fc{position:relative;overflow:hidden;border-radius:24px;padding:40px;min-height:380px;display:flex;flex-direction:column;gap:18px;color:#fff}
+.fc>svg{position:absolute;pointer-events:none}
+.fc h3,.fc p,.fc .big,.fc .lnk,.fc .store{position:relative;z-index:1}
+.fc h3{font-size:clamp(28px,2.9vw,38px);font-weight:800;letter-spacing:-.5px}
+.fc p{font-size:17px;line-height:1.55;max-width:440px;color:#D6DCEA}
+.fc .big{font-size:17px;font-weight:600;color:#fff}
+.fc .lnk{margin-top:auto;display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:18px;font-weight:700}
+.fc .lnk:hover .i{transform:translate(3px,-3px)}
+.fc .lnk .i{width:18px;height:18px;transition:transform .2s}
+.fc .store{display:flex;gap:12px;flex-wrap:wrap}
+.fc .store a{display:flex;flex-direction:column;justify-content:center;height:46px;padding:0 16px;border-radius:8px;background:#000;border:1px solid #2C2C2C;color:#fff;text-decoration:none;line-height:1.1}
+.fc .store small{font-size:9px;color:#9AA1AD}.fc .store strong{font-size:14px;font-weight:600}
+.fdark{background:#0E111C}
+.fblue{background:#14524F}
+.fblue p{color:#DCE4F6}
+.fgrad{background:linear-gradient(120deg,#05070C,#263448)}
+@media (max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}.fc{padding:32px 26px;min-height:0;gap:16px}.fc>svg{opacity:.4}}
+</style>
+<section class="fav" id="urunler">
+  <div class="wrap">
+    <div class="head">
+      <h2>XM'in <span>öne çıkan</span> ürünleri</h2>
+      <p>XM'in sunduğu başlıca ürünler. Güncel koşullar için XM'in kendi sayfaları esastır.</p>
+    </div>
+    <div class="fgrid">
+      <article class="fc fdark">
+        <svg viewBox="0 0 160 220" style="right:-6px;top:30px;width:150px;height:210px" aria-hidden="true"><rect x="30" y="10" width="120" height="210" rx="22" fill="#1A1F2E" stroke="#3A4256" stroke-width="3"/><rect x="42" y="30" width="96" height="180" rx="10" fill="#0B0E16"/><rect x="52" y="44" width="34" height="34" rx="9" fill="#C81E1E"/><rect x="94" y="44" width="34" height="34" rx="9" fill="#0E7C7B"/><rect x="52" y="86" width="34" height="34" rx="9" fill="#2A3142"/><rect x="94" y="86" width="34" height="34" rx="9" fill="#2FA37A"/></svg>
+        <h3>XM uygulaması</h3>
+        <p>XM hesabını telefondan yönetmek ve işlem yapmak için XM'in mobil uygulaması.</p>
+        <a class="lnk" href="https://www.xmglobal.com/tr" rel="noopener">XM'in sitesinde gör <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+      <article class="fc fblue">
+        <svg viewBox="0 0 160 160" style="right:-4px;bottom:-6px;width:170px;height:170px" aria-hidden="true"><rect x="36" y="74" width="92" height="74" rx="8" fill="#1F7F7B"/><rect x="28" y="56" width="108" height="28" rx="6" fill="#35A39D"/><rect x="74" y="56" width="18" height="92" fill="#CDF1EE"/><path d="M83 56c-10-28-46-32-44-10 2 15 29 13 44 10zM83 56c10-28 46-32 44-10-2 15-29 13-44 10z" fill="none" stroke="#CDF1EE" stroke-width="9"/></svg>
+        <h3>XM promosyonları</h3>
+        <p>XM dönemsel bonus kampanyaları düzenleyebiliyor. Bonus riski azaltmaz; tutar ve çekim şartlarını kampanya sayfasından okuyun.</p>
+        <a class="lnk" href="https://partners.xmtrglobal.com/tr/landing/promo-global-dec-2026" rel="noopener">Kampanya sayfası <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+      <article class="fc fdark">
+        <svg viewBox="0 0 160 160" style="right:14px;bottom:0;width:150px;height:150px" aria-hidden="true"><path d="M52 24h56v30a28 28 0 0 1-56 0z" fill="#E0A93A"/><path d="M52 32H34a16 16 0 0 0 18 22M108 32h18a16 16 0 0 1-18 22" fill="none" stroke="#E0A93A" stroke-width="6"/><rect x="74" y="82" width="12" height="22" fill="#C48E25"/><rect x="54" y="104" width="52" height="16" rx="4" fill="#2A3B70"/><circle cx="46" cy="118" r="7" fill="#E0A93A"/><circle cx="114" cy="118" r="7" fill="#E0A93A"/></svg>
+        <h3>XM yarışmaları</h3>
+        <p>XM'in düzenlediği işlem yarışmaları. Katılım koşulları ve ödüller her yarışmada değişir.</p>
+        <a class="lnk" href="https://partners.xmtrglobal.com/tr/social-competitions" rel="noopener">Yarışmaları incele <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+      <article class="fc fgrad">
+        <svg viewBox="0 0 160 200" style="right:10px;bottom:-10px;width:150px;height:190px" aria-hidden="true"><rect x="40" y="20" width="96" height="180" rx="18" fill="#0C1018" stroke="#394257" stroke-width="3"/><rect x="52" y="40" width="72" height="30" rx="7" fill="#15203A"/><polyline points="58,60 70,50 82,56 96,42 112,48" fill="none" stroke="#2FA37A" stroke-width="3"/><rect x="52" y="82" width="72" height="26" rx="7" fill="#15203A"/><rect x="58" y="92" width="40" height="8" rx="4" fill="#0E7C7B"/><rect x="52" y="118" width="72" height="26" rx="7" fill="#15203A"/><rect x="58" y="128" width="54" height="8" rx="4" fill="#2A3350"/></svg>
+        <h3>XM copy trade</h3>
+        <p>Başka yatırımcıların işlemlerini kendi hesabınızda kopyalamanızı sağlar. Geçmiş başarı gelecek kazancı garanti etmez; kopyalanan işlemler de zarar edebilir.</p>
+        <a class="lnk" href="https://partners.xmtrglobal.com/tr/social-copy-trading" rel="noopener">Copy trade'i incele <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NUMBERS ============ -->
+<style>
+.nums{position:relative;background:radial-gradient(circle at 50% 18%,#123F3C 0,#000 45%);color:#fff;padding:clamp(60px,7vw,80px) 0 200px}
+.nums .wrap{max-width:1120px;display:flex;flex-direction:column;align-items:center;gap:56px}
+.nums .head h2{font-size:clamp(30px,3.6vw,42px);font-weight:800;text-align:center;line-height:1.15}
+.nums .head p{font-size:18px;color:var(--soft);text-align:center}
+.stats{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.stat b{display:block;font-size:clamp(44px,5vw,60px);font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:16px}
+.stat span{font-size:18px;line-height:1.4;display:block;max-width:300px}
+.feats{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.feat{border:1px solid #2A3142;border-radius:14px;background:#0D111C;padding:22px;display:flex;flex-direction:column;gap:12px;min-height:240px;transition:border-color .2s}
+.feat:hover{border-color:#3B5590}
+.ic{width:52px;height:52px;border-radius:50%;border:1px solid #2A3142;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.feat h3{font-size:18px;font-weight:700}
+.feat p{font-size:15px;line-height:1.45;color:var(--soft)}
+@media (max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center}.stat span{margin-inline:auto}}
+@media (max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}.feat{min-height:0}}
+.safe{background:#F4F5F7}
+.safe .box{position:relative;margin-top:-170px;border-radius:26px 26px 0 0;background:linear-gradient(120deg,#0B2B2A,#14605D);padding:14px;overflow:hidden;color:#fff}
+.safe .in{position:relative;border:1px solid #3B5590;border-radius:16px;min-height:262px;padding:40px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.safe .in svg{position:absolute;right:30px;bottom:-10px;width:150px;height:180px}
+.safe h2{position:relative;font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.15}
+.safe p{position:relative;max-width:720px;font-size:18px;color:#C9D6F5}
+@media (max-width:640px){.safe .in svg{opacity:.3}}
+</style>
+<section class="nums" id="rakamlar">
+  <div class="wrap">
+    <div class="head"><h2>Başlamadan önce üç adım</h2><p>Para yatırmadan önce atılması gereken adımlar.</p></div>
+    <div class="stats">
+      <div class="stat"><b>Oku</b><span>XM'in risk bildirimini ve hesap sözleşmesini okuyun</span></div>
+      <div class="stat"><b>Dene</b><span>Önce demo hesapta, gerçek para kullanmadan alıştırma yapın</span></div>
+      <div class="stat"><b>Sınırla</b><span>Yalnızca kaybetmeyi göze alabileceğiniz tutarla işlem yapın</span></div>
+    </div>
+    <div class="feats" id="feats"></div>
+    <a class="btn" href="https://affs.click/m3dnp" rel="noopener sponsored" style="font-size:16px;font-weight:500">XM'de hesap aç (ortaklık bağlantısı)</a>
+  </div>
+</section>
+<section class="safe">
+  <div class="wrap">
+    <div class="box"><div class="in">
+      <svg viewBox="0 0 100 120" aria-hidden="true"><path d="M50 6 92 22v34c0 30-20 50-42 60C28 106 8 86 8 56V22z" fill="#1B5E5B" stroke="#6FC9C3" stroke-width="3"/><circle cx="50" cy="60" r="22" fill="none" stroke="#BDEBE7" stroke-width="5"/><path d="M50 48v14M50 71v.5" fill="none" stroke="#BDEBE7" stroke-width="5" stroke-linecap="round"/></svg>
+      <h2>Kaldıraçlı işlemler yüksek risklidir</h2>
+      <p>Yatırdığınız paranın tamamını kaybedebilirsiniz. Hesabınızın hangi XM şirketinde açılacağını ve o şirketin hangi kurumca denetlendiğini önceden kontrol edin.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ BAŞARI ============ -->
+<style>
+.succ{background:#F4F5F7;padding:clamp(56px,7vw,90px) 0 clamp(60px,7vw,100px)}
+.succ .wrap{display:flex;flex-direction:column;align-items:center;gap:clamp(36px,4vw,54px)}
+.succ .head{text-align:center;display:flex;flex-direction:column;gap:14px}
+.succ h2{font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-.8px;color:#0E111C;line-height:1.12}
+.succ .head p{font-size:18px;color:var(--muted)}
+.sgrid{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;text-align:left}
+.sc{position:relative;overflow:hidden;border-radius:24px;padding:40px;min-height:430px;display:flex;flex-direction:column}
+.sc>svg{position:absolute;pointer-events:none}
+.sc h3,.sc p,.sc .lnk{position:relative;z-index:1}
+.sc h3{font-size:clamp(26px,2.7vw,34px);font-weight:800;letter-spacing:-.5px;margin-bottom:16px}
+.sc p{font-size:16px;line-height:1.6;max-width:430px}
+.sc .lnk{margin-top:20px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:17px;font-weight:700}
+.sc .lnk .i{width:16px;height:16px;transition:transform .2s}
+.sc .lnk:hover .i{transform:translate(3px,-3px)}
+.swhite{background:#fff;color:#0E111C;box-shadow:0 1px 0 #E4E7EC inset,0 0 0 1px #E8EAEF}
+.swhite h3{margin-top:auto}
+.swhite p{color:var(--muted)}
+.swhite .lnk{color:var(--blue)}
+.sdark{background:#0E1526;color:#fff}
+.sdark p{color:#C3C8D2;max-width:460px}
+.sdark .lnk{color:#36C98D}
+@media (max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}.sc{min-height:0;padding:32px 26px}.sc>svg{opacity:.5}.swhite h3{margin-top:150px}}
+</style>
+<section class="succ">
+  <div class="wrap">
+    <div class="head">
+      <h2>Deneyiminize göre nereden başlamalı?</h2>
+      <p>İki farklı başlangıç noktası için XM'de bakabilecekleriniz.</p>
+    </div>
+    <div class="sgrid">
+      <article class="sc swhite">
+        <svg viewBox="0 0 220 120" style="right:10px;top:16px;width:260px;height:140px" aria-hidden="true"><defs><linearGradient id="mtl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEFF3"/><stop offset=".5" stop-color="#AEB4BF"/><stop offset="1" stop-color="#D7DBE2"/></linearGradient></defs><g fill="url(#mtl)" stroke="#9AA0AB" stroke-width="1"><rect x="40" y="26" width="26" height="74" rx="13" transform="rotate(14 53 63)"/><rect x="78" y="22" width="26" height="78" rx="13" transform="rotate(14 91 61)"/><rect x="116" y="26" width="26" height="74" rx="13" transform="rotate(14 129 63)"/><rect x="154" y="30" width="26" height="70" rx="13" transform="rotate(14 167 65)"/></g></svg>
+        <h3>Yatırımda yeni misiniz?</h3>
+        <p>Önce demo hesapla platformu tanıyın, XM'in eğitim içeriklerine göz atın. Gerçek hesaba ancak riskleri anladıktan sonra geçin.</p>
+        <a class="lnk" href="https://www.xmglobal.com/tr" rel="noopener">XM'in sitesine git <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+      <article class="sc sdark">
+        <svg viewBox="0 0 200 200" style="right:6px;bottom:0;width:220px;height:220px" aria-hidden="true"><defs><linearGradient id="mtl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9CED8"/><stop offset="1" stop-color="#6B7280"/></linearGradient></defs><g fill="url(#mtl2)" stroke="#444B57" stroke-width="1"><rect x="40" y="110" width="70" height="60" rx="6" transform="skewX(-12)"/><rect x="92" y="78" width="54" height="50" rx="6" transform="skewX(-12)"/></g><circle cx="78" cy="150" r="13" fill="#9AA1AD"/><text x="78" y="155" text-anchor="middle" font-size="14" fill="#2A2F3A" font-weight="800" font-family="Inter,sans-serif">$</text><path d="M150 70v44m0-44-9 10m9-10 9 10" stroke="#8E95A3" stroke-width="5" fill="none"/></svg>
+        <h3>Deneyimli bir yatırımcı mısınız?</h3>
+        <p>Hesap türlerini, MT4 ve MT5 platformlarını, marj koşullarını ve işlem maliyetlerini mevcut aracı kurumunuzla karşılaştırın.</p>
+        <a class="lnk" href="https://www.xmglobal.com/tr" rel="noopener">XM'in koşullarını gör <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUPPORT ============ -->
+<style>
+.sup{position:relative;overflow:hidden;background:#F4F5F7;padding:clamp(80px,9vw,110px) 0 130px;text-align:center}
+.sup .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:20px}
+.sup h2{font-size:clamp(30px,3.8vw,44px);font-weight:800;letter-spacing:-.5px;color:#0B0D12;line-height:1.15}
+.sup p{max-width:600px;color:var(--muted)}
+.dark{margin-top:16px;background:#1A1F2B;color:#fff;border:0;border-radius:8px;font-size:15px;font-weight:600;padding:13px 18px;min-height:48px}
+.dark:hover{background:#2A3142}
+.sup>svg{position:absolute;left:calc(50% + 160px);bottom:-20px;width:200px;height:225px}
+@media (max-width:760px){.sup>svg{left:auto;right:-40px;opacity:.35}}
+</style>
+<section class="sup" id="destek">
+  <div class="wrap">
+    <h2>Hesabınızla ilgili destek XM'den</h2>
+    <p>Hesap, para yatırma ve çekme konularına biz bakamayız. Bu sorular için doğrudan XM'in yardım merkezine başvurun.</p>
+    <a class="dark" style="display:inline-flex;align-items:center;text-decoration:none" href="https://www.xmtrglobal.com/tr/help-center/home" rel="noopener">XM yardım merkezi</a>
+  </div>
+  <svg viewBox="0 0 160 180" aria-hidden="true"><ellipse cx="80" cy="160" rx="72" ry="18" fill="#15171D"/><ellipse cx="80" cy="154" rx="48" ry="11" fill="#2A2D35"/><circle cx="104" cy="20" r="14" fill="#C9CDD5"/><path d="M40 40c20 8 40 10 56 10 12 0 22-6 30-14-2 20-6 34-14 46l8 26c-8-2-14-8-18-14l-24 64c4-30 8-50 14-66-18-18-36-30-52-52z" fill="#D9DDE3" stroke="#8E949E" stroke-width="2"/></svg>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:#ECEDF0;color:#1A1F2B;padding:50px 0 90px}
+.f1{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.f1 h2{font-size:clamp(22px,2.4vw,28px);font-weight:600}
+.soc{display:flex;gap:12px;flex-wrap:wrap}
+.soc a{width:44px;height:44px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.soc a:hover{background:#fff}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:36px 0;border-bottom:1px solid var(--line)}
+.colh{width:100%;display:flex;align-items:center;justify-content:space-between;background:none;border:0;padding:0;margin:0 0 14px;font-size:13px;font-weight:600;color:#8A93A6;letter-spacing:.3px;text-align:left;cursor:default}
+.colh .cv{display:none;flex:none;width:18px;height:18px}
+.cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:14px;font-weight:500}
+.cols a{color:#1A1F2B;text-decoration:none}
+.cols a:hover{color:var(--blue)}
+@media (max-width:900px) and (min-width:641px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  .cols{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 0 0}
+  .col{border-bottom:1px solid var(--line)}
+  .colh{font-size:17px;color:#0E111C;min-height:58px;margin:0;cursor:pointer}
+  .colh .cv{display:block;color:#5B6475;transition:transform .2s}
+  .col.open .colh .cv{transform:rotate(180deg)}
+  .cols ul{max-height:0;overflow:hidden;gap:0}
+  .col.open ul{max-height:1000px;margin-bottom:16px}
+  .col.open ul li{padding:5px 0}
+}
+.trust{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:30px 0 0;border-top:1px solid var(--line);margin-top:4px}
+.plat{display:flex;align-items:center;gap:30px;flex-wrap:wrap;opacity:.55}
+.plat .p{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:700;color:#5B6475}
+.plat .p svg{flex:none}
+.bw{display:flex;gap:8px;flex-wrap:wrap}
+.bw i{width:52px;height:60px;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-style:normal;color:#fff;padding:5px 3px;text-align:center}
+.bw i b{font-size:8px;font-weight:800;line-height:1}
+.bw i u{font-size:6px;text-decoration:none;line-height:1.1;opacity:.9}
+@media (max-width:760px){.trust{flex-direction:column;align-items:flex-start;gap:22px}.plat{flex-direction:column;align-items:flex-start;gap:18px}}
+.stores{display:flex;gap:12px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+.stores a{display:flex;flex-direction:column;justify-content:center;height:44px;padding:0 14px;border:1px solid #8A93A6;border-radius:8px;color:#1A1F2B;text-decoration:none;line-height:1.1}
+.stores a:hover{background:#fff}
+.stores small{font-size:10px}.stores strong{font-size:15px}
+.legal{display:flex;flex-direction:column;gap:16px;padding:24px 0;font-size:13px;line-height:1.6;color:var(--muted)}
+.legal nav{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;font-weight:500}
+.legal a{color:#0B6E6D;text-decoration:none}.legal a:hover{text-decoration:underline}
+.risk{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--line);font-size:14px}
+.risk .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:8px 0}
+.risk a{color:#0B6E6D;text-decoration:none}
+.x{flex:none;width:44px;height:44px;background:none;border:0;display:flex;align-items:center;justify-content:center;border-radius:8px}
+.x:hover{background:#F1F3F6}
+@media (max-width:600px){.risk{font-size:13px}.help{bottom:110px;right:16px}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="f1">
+      <h2>Ortak Rehberi</h2>
+    </div>
+    <div class="cols" id="cols"></div>
+    <div class="legal">
+      <p><b>Bu site XM'in resmî sitesi değildir;</b> bağımsız bir XM ortağı tarafından işletilir. Kayıt bağlantıları ortaklık bağlantılarıdır ve bu bağlantılardan yapılan kayıtlardan komisyon alabiliriz.</p>
+      <p>Buradaki bilgiler genel tanıtım amaçlıdır, yatırım tavsiyesi değildir. Lisans ve yasal belgeler için XM'in resmî sitesine bakın.</p>
+      <p>Risk uyarısı: Kaldıraçlı ürünler yüksek risk taşır ve yatırdığınız sermayeyi kaybetmenizle sonuçlanabilir. Lütfen <a href="https://www.xmglobal.com/tr" rel="noopener">XM'in risk bildirimini</a> okuyun ve eksiksiz bir biçimde anladığınızdan emin olun.</p>
+      <p><b>Kısıtlamalar:</b> XM bazı ülkelerde hizmet vermez. Hizmetin bulunduğunuz ülkede yasal ve sizin için erişilebilir olduğunu kayıttan önce kontrol edin.</p>
+      <p>© <span id="yr"></span> Ortak Rehberi</p>
+    </div>
+  </div>
+</footer>
+<div class="risk" id="risk" role="region" aria-label="Risk uyarısı">
+  <div class="wrap">
+    <div><b>Risk uyarısı:</b> Sermayeniz risk altındadır. Kaldıraçlı ürünler herkese uygun olmayabilir. Lütfen <a href="https://www.xmglobal.com/tr" rel="noopener">XM'in risk bildirimini</a> okuyun.</div>
+    <button class="x" id="riskX" aria-label="Kapat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6475" stroke-width="2"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  </div>
+</div>
+
+<script>
+{
+  // Avantaj kartları
+  const feats=[
+    ['Spreadler','Hesap türüne ve piyasaya göre değişir. Güncel tabloyu XM\'den kontrol edin.','<path d="M14 10l6-6M14 10V5M14 10h5M10 14l-6 6M10 14v5M10 14H5"/>'],
+    ['Swap ve komisyon','Gece taşınan pozisyonlarda ek maliyet doğabilir.','<path d="M7 6l5 5 5-5M7 13l5 5 5-5"/>'],
+    ['Emir gerçekleşmesi','Hızlı piyasada emir, beklediğiniz fiyattan farklı gerçekleşebilir.','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
+    ['Para çekme','Süre ve olası ücretler ödeme yöntemine göre değişebilir.','<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>']
+  ];
+  document.getElementById('feats').innerHTML=feats.map(([t,d,i])=>`<div class="feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4FC4BE" stroke-width="2" stroke-linecap="round" aria-hidden="true">${i}</svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  // Ödül rozetleri
+  const badges=[['Lisans','Hesabınız hangi XM şirketinde açılıyor?'],['Maliyet','Spread, swap ve komisyon ne kadar?'],['Kaldıraç','Kayıp ne kadar büyüyebilir?'],['Çekim','Para çekme şartları ve süreleri neler?'],['Bonus','Bonusun çekim ve hacim şartı var mı?'],['Ülke','Hizmet ülkenizde yasal mı?']];
+  document.getElementById('badges').innerHTML=badges.map(([a,b])=>`<div class="badge"><div class="bx">${a}</div><small>${b}</small></div>`).join('');
+
+  // Alt bilgi sütunları
+  const X='https://www.xmglobal.com/tr',P='https://partners.xmtrglobal.com/tr/';
+  const cols=[
+    ['BU SİTE',[['Ürünler','#urunler'],['Üç adım','#rakamlar'],['Destek','#destek']]],
+    ['XM ÜRÜNLERİ',[['XM copy trade',P+'social-copy-trading'],['XM yarışmaları',P+'social-competitions']]],
+    ['ORTAKLIK',[['Ortaklık çeşitleri',P+'partner-types'],['Ödeme planları',P+'paymentplans'],['Avantajlar',P+'advantages']]],
+    ['XM',[['XM resmî sitesi',X],['Yardım merkezi','https://www.xmtrglobal.com/tr/help-center/home']]]
+  ];
+  document.getElementById('cols').innerHTML=cols.map(([h,l])=>`<div class="col"><button class="colh" type="button">${h}<svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><ul>${l.map(x=>Array.isArray(x)?`<li><a href="${x[1]}" rel="noopener">${x[0]}</a></li>`:`<li><a href="https://www.xmglobal.com/tr" rel="noopener">${x}</a></li>`).join('')}</ul></div>`).join('');
+  document.querySelectorAll('.cols .colh').forEach(b=>b.addEventListener('click',()=>{if(innerWidth<=640)b.parentElement.classList.toggle('open')}));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+
+  // Varlık şeridi
+  const eu='<rect x="2" y="8" width="18" height="18" rx="3" fill="#1F48B8"/><g fill="#FFD43B"><circle cx="11" cy="12" r="1"/><circle cx="15" cy="17" r="1"/><circle cx="11" cy="22" r="1"/><circle cx="7" cy="17" r="1"/></g>';
+  const us=(x,y,w,h)=>`<g transform="translate(${x} ${y})"><rect width="${w}" height="${h}" rx="3" fill="#fff"/><rect y="${h*.2}" width="${w}" height="${h*.12}" fill="#D52B1E"/><rect y="${h*.48}" width="${w}" height="${h*.12}" fill="#D52B1E"/><rect y="${h*.76}" width="${w}" height="${h*.12}" fill="#D52B1E"/><rect width="${w*.45}" height="${h*.5}" rx="2" fill="#1F48B8"/></g>`;
+  const uk='<rect x="2" y="8" width="18" height="18" rx="3" fill="#1F3A93"/><path d="M2 8l18 18M20 8 2 26" stroke="#fff" stroke-width="3"/><path d="M11 8v18M2 17h18" stroke="#fff" stroke-width="5"/><path d="M11 8v18M2 17h18" stroke="#D52B1E" stroke-width="2.5"/>';
+  const jp='<g transform="translate(10 4)"><rect width="18" height="18" rx="3" fill="#fff"/><circle cx="9" cy="9" r="4.5" fill="#D52B1E"/></g>';
+  const bar=(c1,c2)=>`<rect x="1" y="1" width="28" height="28" rx="6" fill="${c1}"/><path d="M8 19h6l1 4H7zM16 19h6l1 4h-8zM12 13h6l1 4h-8z" fill="${c2}"/>`;
+  const A=[
+    ['EURUSD','Euro vs U.S. Dollar',eu+us(10,2,18,14)],
+    ['US500','S&P 500 (US500)',us(3,7,24,16)],
+    ['GOLD','Gold',bar('#D9A84E','#FFF3C4')],
+    ['COFFEE','US Coffee','<rect x="1" y="1" width="28" height="28" rx="6" fill="#3B1F14"/><ellipse cx="15" cy="15" rx="6" ry="8.5" transform="rotate(30 15 15)" fill="#C8834F"/><path d="M12 9c3 3 3 9 6 12" stroke="#3B1F14" stroke-width="1.6" fill="none"/>'],
+    ['Apple','Apple (AAPL.OQ)','<rect x="1" y="1" width="28" height="28" rx="6" fill="#fff"/><text x="15" y="18" text-anchor="middle" font-size="8" font-weight="800" font-family="Inter,sans-serif" fill="#111">AAPL</text>'],
+  ];
+  const card=([t,d,i],h)=>`<a class="asset" href="https://www.xmglobal.com/tr" rel="noopener"${h?' aria-hidden="true" tabindex="-1"':''}><svg viewBox="0 0 30 30" aria-hidden="true">${i}</svg><div><b>${t}</b><span>${d}</span></div></a>`;
+  document.getElementById('belt').innerHTML=A.map(a=>card(a)).join('');
+
+  // Hero arka plan dalgaları
+  const w=document.getElementById('waves');let s='';
+  for(let k=0;k<18;k++){const y=560+k*12,c=[470,424,378,512,466,420,554,508,462,596,550,504,638,592,546,680,634,588][k];s+=`<path d="M0 ${y} Q 360 ${c} 720 ${500+k*12} T 1440 ${300+k*20}" stroke="#1F6B68" stroke-opacity=".35" fill="none"/>`}
+  w.insertAdjacentHTML('afterbegin',s);
+
+  // Mobil menü
+  const hdr=document.getElementById('hdr'),bg=document.getElementById('burger');
+  const setM=o=>{hdr.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Menüyü kapat':'Menüyü aç');document.body.style.overflow=o?'hidden':''};
+  bg.addEventListener('click',()=>setM(!hdr.classList.contains('open')));
+  addEventListener('resize',()=>{if(innerWidth>1060&&hdr.classList.contains('open'))setM(false)});
+
+  // Açılır menüler
+  const dds=[...document.querySelectorAll('.dd')];
+  dds.forEach(d=>d.querySelector('button').addEventListener('click',e=>{
+    e.stopPropagation();const o=!d.classList.contains('open');
+    dds.forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});
+    if(o){d.classList.add('open');d.querySelector('button').setAttribute('aria-expanded','true')}
+  }));
+  document.addEventListener('click',()=>dds.forEach(x=>x.classList.remove('open')));
+  document.querySelectorAll('nav.main a, .menu a, .acts a').forEach(a=>a.addEventListener('click',()=>setM(false)));
+
+  // Risk şeridi kapatma
+  const risk=document.getElementById('risk');
+  try{if(sessionStorage.getItem('riskKapali'))risk.hidden=true}catch(e){}
+  document.getElementById('riskX').addEventListener('click',()=>{risk.hidden=true;try{sessionStorage.setItem('riskKapali','1')}catch(e){}});
+
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')dds.forEach(x=>x.classList.remove('open'))});
+
+}
+</script>
+</body>
+</html>
